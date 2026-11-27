@@ -8,7 +8,7 @@ public class ConexionDB {
 
     private static ConexionDB instancia;
 
-    private final String URL = "jdbc:sqlite:tienda_videojuegos.db";
+    private final String URL = "jdbc:sqlite:ejercicio3/tienda_videojuegos.db";
 
     private ConexionDB() {
     }
