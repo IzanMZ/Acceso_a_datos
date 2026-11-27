@@ -1,0 +1,4 @@
+com\ejercicio1\Main.class
+com\ejercicio1\Tablas\Crud_Departament.class
+com\ejercicio1\BaseDeDatos\CreacionBaseDatos.class
+com\ejercicio1\BaseDeDatos\Conexion.class

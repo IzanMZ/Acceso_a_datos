@@ -1,0 +1,18 @@
+Apache Derby:
+
+Apache Derby es una base de datos hecha en Java que puede funcionar dentro de una aplicación
+o como servidor. Es ligera, utiliza SQL y no necesita instalar un servidor externo si se usa 
+en modo embebido. Es una buena opción para proyectos sencillos y prácticas, aunque tiene menos funciones y actualmente se utiliza menos que otros gestores.
+
+H2:
+
+H2 es una base de datos Java bastante rápida y fácil de utilizar. Permite guardar datos
+en archivos o en memoria y conectarse desde Java mediante JDBC. Es muy útil para pruebas 
+y proyectos pequeños o medianos, aunque puede quedarse corta en aplicaciones más grandes.
+
+HSQLDB:
+
+HSQLDB es otra base de datos desarrollada en Java que destaca por ocupar poco espacio y 
+funcionar rápido. Puede utilizarse en memoria o guardar los datos en archivos, y permite 
+trabajar con SQL sin necesidad de instalar un servidor. Es bastante útil para proyectos Java,
+prácticas y pruebas, aunque no está pensada principalmente para aplicaciones muy grandes.
